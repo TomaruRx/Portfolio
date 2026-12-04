@@ -1,4 +1,6 @@
 *.png
+!contents/image/yukai_icon.png
+!contents/image/tomaranutodo_icon.png
 *.jpg
 *.ttf
 *.woff
