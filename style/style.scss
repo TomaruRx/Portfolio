@@ -1340,6 +1340,11 @@ h1::after, h2::after {
 }
 
 @media (max-width: 640px) {
+  .languages-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+  }
+
   .project-icon {
     width: 120px;
     height: 120px;
