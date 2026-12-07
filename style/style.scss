@@ -1573,4 +1573,166 @@ footer {
   transform: translate(-50%, -2px);
 }
 
+/* About profile */
+.profile-layout {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.profile-heading {
+  flex: 1;
+  min-width: 0;
+}
+
+.profile-heading h3 {
+  margin: 0;
+}
+
+.profile-detail {
+  margin: 12px 0;
+  font-size: 0.95rem;
+  line-height: 1.9;
+  overflow-wrap: anywhere;
+}
+
+.profile-detail-label {
+  display: inline-block;
+  margin-right: 8px;
+  padding: 0 8px;
+  border: 1px solid currentColor;
+  border-radius: 4px;
+  color: #00fffc;
+  font-weight: 700;
+}
+
+.profile-detail--interests .profile-detail-label {
+  color: #ff8bff;
+}
+
+.profile-detail-value {
+  color: #e0e0ff;
+}
+
+.profile-icon {
+  width: clamp(64px, 18vw, 150px);
+  height: clamp(64px, 18vw, 150px);
+  flex-shrink: 0;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.profile-icon img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.profile-text {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+/* About SNS links */
+.sns-links-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  align-items: start;
+}
+
+.sns-card-column {
+  display: grid;
+  gap: 20px;
+  min-width: 0;
+}
+
+.sns-card {
+  box-sizing: border-box;
+  height: auto;
+  min-width: 0;
+  gap: 16px;
+}
+
+.sns-card-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.sns-card-header h3 {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.sns-card-heading {
+  min-width: 0;
+}
+
+.sns-card-header .sns-card-comment {
+  margin: 6px 0 0;
+  overflow-wrap: anywhere;
+}
+
+.sns-card-icon {
+  display: block;
+  width: 64px;
+  height: 64px;
+  flex-shrink: 0;
+  object-fit: contain;
+  color: #00fffc;
+}
+
+.sns-card-icon--github,
+.sns-card-icon--instagram,
+.sns-card-icon--reads,
+.sns-card-icon--repov {
+  filter: invert(1) brightness(1.2);
+}
+
+.sns-card-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: rgba(0, 255, 252, 0.1);
+  font-size: 2rem;
+}
+
+.sns-card-link {
+  box-sizing: border-box;
+  width: 100%;
+  margin: 0;
+  border-radius: 8px;
+  overflow-wrap: anywhere;
+}
+
+.sns-card-link:focus-visible {
+  outline: 2px solid #00fffc;
+  outline-offset: 4px;
+}
+
+.sns-card-link--pending {
+  display: block;
+  padding: 8px 14px;
+  border: 1px dashed rgba(252, 0, 255, 0.5);
+  color: #b7b7cf;
+}
+
+.sns-copy-email {
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  flex-wrap: wrap;
+}
+
+.sns-copy-email::after {
+  content: none;
+}
+
+.sns-copy-label {
+  margin-left: auto;
+  font-size: 0.875rem;
+}
+
 
