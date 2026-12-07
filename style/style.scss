@@ -952,8 +952,16 @@ h1::after, h2::after {
 }
 
 /* Skills Category */
+#languages {
+  padding: 20px;
+}
+
+#languages > h2 {
+  margin-bottom: 16px;
+}
+
 .skills-category {
-  margin-bottom: 40px;
+  margin-bottom: 24px;
 }
 
 .skills-category:last-child {
@@ -961,21 +969,21 @@ h1::after, h2::after {
 }
 
 .skills-category-title {
-  font-size: 1.3rem;
+  font-size: 1.2rem;
   color: #fc00ff;
-  margin-bottom: 20px;
+  margin-bottom: 12px;
   margin-top: 0;
   text-shadow: 0 0 8px rgba(252, 0, 255, 0.4);
-  padding-bottom: 8px;
+  padding-bottom: 6px;
   border-bottom: 2px solid rgba(252, 0, 255, 0.3);
 }
 
 /* Languages Grid */
 .languages-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(80px, 120px));
-  gap: 20px;
-  margin-top: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(72px, 96px));
+  gap: 12px;
+  margin-top: 12px;
   justify-content: start;
 }
 
@@ -1070,16 +1078,16 @@ h1::after, h2::after {
 }
 
 .icon-wrapper {
-  width: 64px;
-  height: 64px;
-  margin: 0 auto 10px;
+  width: 48px;
+  height: 48px;
+  margin: 0 auto 6px;
   display: flex;
   align-items: center;
   justify-content: center;
   background: rgba(252, 0, 255, 0.08);
   border: 1px solid #fc00ff;
   border-radius: 8px;
-  padding: 6px;
+  padding: 5px;
   transition: all 0.3s ease;
 }
 
@@ -1102,8 +1110,8 @@ h1::after, h2::after {
 }
 
 .language-detail-tab {
-  margin-top: 16px;
-  padding: 16px;
+  margin-top: 10px;
+  padding: 12px;
   background: rgba(16, 16, 32, 0.85);
   border: 1px solid rgba(0, 255, 252, 0.3);
   border-radius: 8px;
