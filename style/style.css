@@ -921,8 +921,8 @@ h1::after, h2::after {
 /* Languages Grid */
 .languages-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(72px, 96px));
-  gap: 12px;
+  grid-template-columns: repeat(auto-fit, minmax(64px, 80px));
+  gap: 8px;
   margin-top: 12px;
   justify-content: start;
 }
@@ -993,6 +993,7 @@ h1::after, h2::after {
 
 .language-item {
   position: relative;
+  min-width: 0;
 }
 
 .language-icon-trigger {
@@ -1047,6 +1048,7 @@ h1::after, h2::after {
   color: #00fffc;
   font-size: 0.85rem;
   margin: 0;
+  overflow-wrap: anywhere;
 }
 
 .language-detail-tab {
@@ -1284,7 +1286,7 @@ h1::after, h2::after {
 }
 @media (max-width: 640px) {
   .languages-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 80px));
     gap: 8px;
   }
   .project-icon {
