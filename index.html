@@ -77,23 +77,27 @@
 
         <section id="qualification" class="card">
             <h2>Qualification</h2>
-            <div class="qualifications-grid">
-                <article class="qualification-item project-like">
-                    <div class="qualification-header">
-                        <h3>日本漢字能力検定 3級<span class="qualification-year"> 取得年: 2023</span></h3>
-                        <!-- <p class="qualification-meta">取得年: <strong>2023</strong></p> -->
-                    </div>
-                    <hr class="qualification-sep" />
-                    <p class="qualification-desc">漢字の読解・書写能力を測り、漢字表現力や語彙力を証明する資格</p>
-                </article>
-                <article class="qualification-item project-like">
-                    <div class="qualification-header">
-                        <h3>日本漢字能力検定 2級<span class="qualification-year"> 取得年: 2026</span></h3>
-                        <!-- <p class="qualification-meta">取得年: <strong>2026</strong></p> -->
-                    </div>
-                    <!-- <hr class="qualification-sep" /> -->
-                    <!-- <p class="qualification-desc">漢字の読解・書写能力を測り、漢字表現力や語彙力を証明する資格</p> -->
-                </article>
+            <div class="about-tree">
+                <ul class="tree-children" role="list">
+                    <li class="tree-item" role="listitem">
+                        <div class="tree-date">2023</div>
+                        <div class="tree-node-group">
+                            <p class="tree-node">日本漢字能力検定 3級 取得</p>
+                        </div>
+                    </li>
+                    <li class="tree-item" role="listitem">
+                        <div class="tree-date">2026.3</div>
+                        <div class="tree-node-group">
+                            <p class="tree-node">日本漢字能力検定 2級 取得</p>
+                        </div>
+                    </li>
+                    <li class="tree-item" role="listitem">
+                        <div class="tree-date">2027.1</div>
+                        <div class="tree-node-group">
+                            <p class="tree-node">基本情報技術者（FE）取得</p>
+                        </div>
+                    </li>
+                </ul>
             </div>
         </section>
 
@@ -256,7 +260,7 @@
                                 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-plain.svg" alt="html" />
                             </div>
                             <p>HTML</p>
-                            <div class="proficiency" data-level="2">++</div>
+                            <div class="proficiency" data-level="3">+++</div>
                         </button>
                         <div class="language-detail-tab" id="language-detail-html" role="region" aria-label="HTML詳細" hidden>
                             <p class="language-detail-text">WEB開発</p>
@@ -375,7 +379,7 @@
             </div>
 
             <div class="skills-category">
-                <h3 class="skills-category-title">Dev tools</h3>
+                <h3 class="skills-category-title">Dev Tools</h3>
                 <div class="languages-grid">
                     <div class="language-item" data-language="vscode">
                         <button class="language-icon-trigger" type="button" aria-expanded="false" aria-controls="language-detail-vscode">
@@ -393,13 +397,26 @@
                     <div class="language-item" data-language="github">
                         <button class="language-icon-trigger" type="button" aria-expanded="false" aria-controls="language-detail-github">
                             <div class="icon-wrapper">
-                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="vscode" />
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="github" />
                             </div>
                             <p>GitHub</p>
                             <div class="proficiency" data-level="3">+++</div>
                         </button>
                         <div class="language-detail-tab" id="language-detail-github" role="region" aria-label="GitHub詳細" hidden>
-                            <p class="language-detail-text">コード管理</p>
+                            <p class="language-detail-text">ソースコード管理・共有</p>
+                        </div>
+                    </div>
+
+                    <div class="language-item" data-language="git">
+                        <button class="language-icon-trigger" type="button" aria-expanded="false" aria-controls="language-detail-git">
+                            <div class="icon-wrapper">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="git" />
+                            </div>
+                            <p>Git</p>
+                            <div class="proficiency" data-level="2">++</div>
+                        </button>
+                        <div class="language-detail-tab" id="language-detail-git" role="region" aria-label="Git詳細" hidden>
+                            <p class="language-detail-text">バージョン管理</p>
                         </div>
                     </div>
 
@@ -419,10 +436,10 @@
             </div>
 
             <div class="skills-category">
-                <h3 class="skills-category-title">Other</h3>
+                <h3 class="skills-category-title">Game &amp; Creative</h3>
                 <div class="languages-grid">
                     <div class="language-item" data-language="blender">
-                        <button class="language-icon-trigger" type="button" aria-expanded="false" aria-controls="language-detail-html">
+                        <button class="language-icon-trigger" type="button" aria-expanded="false" aria-controls="language-detail-blender">
                             <div class="icon-wrapper">
                                 <img src="https://img.icons8.com/fluency/48/blender-3d.png" alt="blender3d" />
                             </div>
@@ -434,19 +451,31 @@
                         </div>
                     </div>
 
-                    <div class="language-item" data-language="tjs">
+                    <!-- <div class="language-item" data-language="tjs">
                         <button class="language-icon-trigger" type="button" aria-expanded="false" aria-controls="language-detail-tjs2">
                             <div class="icon-wrapper">
-                                <img src="https://img.icons8.com/?size=100&id=37596&format=png&color=000000" alt="TJS2" />
+                                <img src="assets/icons/tjs.svg" alt="TJS2" />
                             </div>
                             <p>TJS2</p>
                             <div class="proficiency" data-level="3">+</div>
                         </button>
                         <div class="language-detail-tab" id="language-detail-tjs2" role="region" aria-label="TJS2詳細" hidden>
-                            <p class="language-detail-text">ゲーム制作(＠吉里吉里/KAG)</p>
+                            <p class="language-detail-text">ゲーム制作</p>
+                        </div>
+                    </div> -->
+
+                    <div class="language-item" data-language="krkrz">
+                        <button class="language-icon-trigger" type="button" aria-expanded="false" aria-controls="language-detail-krkrz">
+                            <div class="icon-wrapper">
+                                <img src="assets/icons/krkr.ico" alt="krkrz" />
+                            </div>
+                            <p>吉里吉里/KAG</p>
+                            <div class="proficiency" data-level="2">++</div>
+                        </button>
+                        <div class="language-detail-tab" id="language-detail-krkrz" role="region" aria-label="吉里吉里Z詳細" hidden>
+                            <p class="language-detail-text">ゲーム制作</p>
                         </div>
                     </div>
-                </div>
             </div>
         </section>
 
